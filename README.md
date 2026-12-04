@@ -35,15 +35,7 @@ npm install
 
 ## 2. Set up `.env`
 
-In the `server/` folder, copy the example file and fill in a secret:
-
-```bash
-cd server
-copy .env.example .env        # Windows
-# cp .env.example .env       # Mac / Linux
-```
-
-`server/.env.example` already points at local MongoDB:
+Create a .env file and copy this code 
 
 ```
 PORT=5000
